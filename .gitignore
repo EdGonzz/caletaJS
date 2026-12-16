@@ -161,3 +161,4 @@ todo.md
 *~
 .vercel
 .env*
+!.env.example

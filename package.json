@@ -1,7 +1,7 @@
 {
   "name": "caleta",
   "version": "1.0.0",
-  "description": "Single Page Application (SPA) de alto rendimiento para el seguimiento simulado de inversiones en criptomonedas.",
+  "description": "Simulated multi-wallet cryptocurrency portfolio tracker SPA built with Vanilla JavaScript, Tailwind CSS v4, TradingView Lightweight Charts, and a Vercel CoinGecko API proxy.",
   "type": "module",
   "main": "index.js",
   "scripts": {
@@ -16,18 +16,20 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/edgonz/caleta.git"
+    "url": "https://github.com/EdGonzz/caletaJS.git"
   },
   "bugs": {
-    "url": "https://github.com/edgonz/caleta/issues"
+    "url": "https://github.com/EdGonzz/caletaJS/issues"
   },
-  "homepage": "https://github.com/edgonz/caleta#readme",
+  "homepage": "https://github.com/EdGonzz/caletaJS#readme",
   "keywords": [
     "spa",
-    "criptomonedas",
-    "inversiones",
-    "javascript",
-    "tailwindcss"
+    "cryptocurrency",
+    "portfolio-tracker",
+    "vanilla-javascript",
+    "tailwindcss",
+    "lightweight-charts",
+    "vercel"
   ],
   "author": "Edwin Contreras",
   "license": "MIT",
